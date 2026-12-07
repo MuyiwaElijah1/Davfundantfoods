@@ -1,0 +1,356 @@
+/* ==========================================================================
+   DAVFUNDANT FOODS - RESPONSIVE STYLESHEET
+   Mobile-First & Breakpoint Refinements
+   ========================================================================== */
+
+/* --- 1. TABLET & MEDIUM SCREENS (max-width: 1024px) --- */
+@media screen and (max-width: 1024px) {
+  .section-title {
+    font-size: 2.15rem;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
+  }
+
+  .hero-trust-row {
+    justify-content: center;
+  }
+
+  .hero-media-wrap {
+    max-width: 620px;
+    margin: 0 auto;
+  }
+
+  .badge-top-left {
+    top: -12px;
+    left: 0;
+  }
+
+  .badge-bottom-right {
+    bottom: -12px;
+    right: 0;
+  }
+
+  /* About Grid */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-media-col {
+    max-width: 580px;
+    margin: 0 auto;
+  }
+
+  .about-image-wrapper img {
+    height: 400px;
+  }
+
+  /* Gallery Grid */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Featured Rows */
+  .featured-row {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .featured-row.reverse {
+    direction: ltr;
+  }
+
+  .featured-media {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .featured-media img {
+    height: 360px;
+  }
+
+  /* Why Grid */
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Founder Grid */
+  .founder-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .founder-media {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  /* Timeline */
+  .timeline-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .timeline-container::before {
+    display: none;
+  }
+
+  /* Testimonials */
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  /* Contact */
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  /* Footer */
+  .footer-top-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  /* Modal */
+  .modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-image-col {
+    height: 260px;
+    min-height: auto;
+  }
+
+  .modal-details-col {
+    padding: 1.75rem;
+  }
+}
+
+/* --- 2. MOBILE LANDSCAPE & PHONES (max-width: 768px) --- */
+@media screen and (max-width: 768px) {
+  /* Navigation */
+  .nav-menu,
+  .nav-actions .btn-whatsapp {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: flex;
+  }
+
+  .nav-container {
+    height: 72px;
+  }
+
+  .brand-logo-img {
+    height: 44px;
+  }
+
+  /* Hero */
+  .hero-section {
+    padding-top: 110px;
+    padding-bottom: 70px;
+  }
+
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .hero-main-frame img {
+    height: 320px;
+  }
+
+  .floating-badge {
+    position: relative;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    margin-top: 1rem;
+    animation: none;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .badge-top-left {
+    display: none;
+  }
+
+  .hero-scroll-indicator {
+    display: none;
+  }
+
+  /* Section Spacing */
+  .about-section,
+  .gallery-section,
+  .featured-section,
+  .why-section,
+  .founder-section,
+  .journey-section,
+  .testimonials-section,
+  .contact-section {
+    padding: 70px 0;
+  }
+
+  .section-title {
+    font-size: 1.85rem;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+  }
+
+  /* About stats */
+  .about-stats-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .about-stamp {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    max-width: 100%;
+    margin-top: 1rem;
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-filters {
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding-bottom: 0.5rem;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+  }
+
+  .filter-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* Why Grid */
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Timeline */
+  .timeline-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .timeline-step {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+
+  .step-badge {
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  /* Social Grid */
+  .social-feed-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Contact & Forms */
+  .guide-card,
+  .order-builder-card {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .quick-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Footer */
+  .footer-top-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  /* Floating WhatsApp */
+  .floating-whatsapp {
+    bottom: 20px;
+    right: 20px;
+    width: 52px;
+    height: 52px;
+  }
+
+  .floating-whatsapp svg {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+/* --- 3. SMALL MOBILE PHONES (max-width: 480px) --- */
+@media screen and (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .featured-title {
+    font-size: 1.65rem;
+  }
+
+  .featured-media img {
+    height: 280px;
+  }
+
+  .social-feed-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .social-buttons-row {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .social-pill {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO & Brand Metadata -->
+  <title>Davfundant Foods | Quality Nigerian Food Brand • Delivery & Catering</title>
+  <meta name="description" content="Good Food. Made With Purpose. Davfundant Foods delivers quality, thoughtfully prepared Nigerian food including smoky party Jollof, gourmet Ofada with Ayamase, spicy grills, and full event catering.">
+  <meta name="keywords" content="Davfundant Foods, Nigerian food Lagos, party Jollof rice, Ofada rice Ayamase, Asun, Nigerian food catering, Lagos food delivery">
+  <meta name="author" content="Davfundant Foods">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Davfundant Foods | Good Food. Made With Purpose.">
+  <meta property="og:description" content="Quality food, thoughtfully prepared and proudly served by Davfundant Foods. Order conveniently via WhatsApp.">
+  <meta property="og:image" content="assets/images/hero-jollof.jpg">
+  <meta property="og:site_name" content="Davfundant Foods">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Davfundant Foods | Quality Nigerian Food Brand">
+  <meta name="twitter:description" content="Good Food. Made With Purpose. Lagos delivery and pickup.">
+  <meta name="twitter:image" content="assets/images/hero-jollof.jpg">
+
+  <!-- Google Fonts Preconnect & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Core & Responsive Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo-web.png">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "Davfundant Foods",
+    "image": "assets/images/logo-web.png",
+    "description": "Quality Nigerian food thoughtfully prepared and proudly served.",
+    "servesCuisine": "Nigerian",
+    "email": "Davfundantglobal@gmail.com",
+    "telephone": "+2348095980779",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lagos",
+      "addressCountry": "NG"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. STICKY NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header" id="mainHeader">
+    <div class="container nav-container">
+      <!-- Brand Identity Logo -->
+      <a href="#home" class="brand-link" aria-label="Davfundant Foods Homepage">
+        <img src="assets/images/logo-web.png" alt="Davfundant Foods - Your Satisfaction, Our Priority" class="brand-logo-img" width="180" height="52">
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Our Work</a>
+        <a href="#featured" class="nav-link">Featured</a>
+        <a href="#why" class="nav-link">Why Davfundant</a>
+        <a href="#founder" class="nav-link">The Founder</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Navigation Actions -->
+      <div class="nav-actions">
+        <a href="https://wa.me/2348095980779" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="navWhatsappBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.878.479 1.848.732 2.849.733h.001c3.18 0 5.767-2.586 5.768-5.766 0-1.54-.599-2.989-1.688-4.078-1.09-1.09-2.538-1.69-4.08-1.697zm6.758 10.457c-.282.793-1.396 1.455-2.28 1.646-.607.13-1.4.233-4.07-1.116-3.414-1.722-5.61-5.187-5.782-5.414-.167-.228-1.385-1.844-1.385-3.518 0-1.674.877-2.497 1.189-2.84.312-.344.68-.43.907-.43.227 0 .454.002.653.012.211.01.493-.08.771.587.283.687.964 2.355 1.05 2.527.085.172.142.373.028.6-.114.228-.171.372-.341.572-.17.2-.358.446-.511.6-.171.171-.349.358-.15.701.199.343.884 1.458 1.896 2.361 1.302 1.162 2.4 1.523 2.743 1.694.343.172.544.143.744-.086.2-.229.856-.998 1.085-1.341.228-.344.457-.286.77-.171.314.114 1.996.942 2.339 1.114.342.171.57.257.656.4.085.143.085.83-.198 1.623z"/>
+          </svg>
+          <span>Order on WhatsApp</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <img src="assets/images/logo-web.png" alt="Davfundant Foods" height="40">
+      <button type="button" class="drawer-close" id="mobileDrawerClose" aria-label="Close navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link">Home</a></li>
+      <li><a href="#about" class="mobile-nav-link">About Brand</a></li>
+      <li><a href="#work" class="mobile-nav-link">Our Work / Menu</a></li>
+      <li><a href="#featured" class="mobile-nav-link">Featured Spotlights</a></li>
+      <li><a href="#why" class="mobile-nav-link">Why Davfundant</a></li>
+      <li><a href="#founder" class="mobile-nav-link">The Founder</a></li>
+      <li><a href="#journey" class="mobile-nav-link">Brand Journey</a></li>
+      <li><a href="#testimonials" class="mobile-nav-link">Testimonials</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact & Order</a></li>
+    </ul>
+
+    <div class="drawer-footer">
+      <a href="https://wa.me/2348095980779" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="mobileWhatsappBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.878.479 1.848.732 2.849.733h.001c3.18 0 5.767-2.586 5.768-5.766 0-1.54-.599-2.989-1.688-4.078-1.09-1.09-2.538-1.69-4.08-1.697zm6.758 10.457c-.282.793-1.396 1.455-2.28 1.646-.607.13-1.4.233-4.07-1.116-3.414-1.722-5.61-5.187-5.782-5.414-.167-.228-1.385-1.844-1.385-3.518 0-1.674.877-2.497 1.189-2.84.312-.344.68-.43.907-.43.227 0 .454.002.653.012.211.01.493-.08.771.587.283.687.964 2.355 1.05 2.527.085.172.142.373.028.6-.114.228-.171.372-.341.572-.17.2-.358.446-.511.6-.171.171-.349.358-.15.701.199.343.884 1.458 1.896 2.361 1.302 1.162 2.4 1.523 2.743 1.694.343.172.544.143.744-.086.2-.229.856-.998 1.085-1.341.228-.344.457-.286.77-.171.314.114 1.996.942 2.339 1.114.342.171.57.257.656.4.085.143.085.83-.198 1.623z"/>
+        </svg>
+        <span>Order on WhatsApp</span>
+      </a>
+      <p class="brand-service-model" style="font-size: 0.85rem; text-align: center; color: var(--text-muted);">Delivery and Pickup only</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- =======================================================================
+         2. HERO SECTION
+         ======================================================================= -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Hero Copy -->
+          <div class="hero-content">
+            <span class="hero-badge">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+              Premium Nigerian Food Brand
+            </span>
+
+            <h1 class="hero-title">
+              Good Food. <br>
+              <span>Made With Purpose.</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Quality food, thoughtfully prepared and proudly served by Davfundant Foods. From rich celebratory party trays to authentic daily delicacies, we bring quality and comfort straight to you.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="https://wa.me/2348095980779" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="heroWhatsappBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.878.479 1.848.732 2.849.733h.001c3.18 0 5.767-2.586 5.768-5.766 0-1.54-.599-2.989-1.688-4.078-1.09-1.09-2.538-1.69-4.08-1.697zm6.758 10.457c-.282.793-1.396 1.455-2.28 1.646-.607.13-1.4.233-4.07-1.116-3.414-1.722-5.61-5.187-5.782-5.414-.167-.228-1.385-1.844-1.385-3.518 0-1.674.877-2.497 1.189-2.84.312-.344.68-.43.907-.43.227 0 .454.002.653.012.211.01.493-.08.771.587.283.687.964 2.355 1.05 2.527.085.172.142.373.028.6-.114.228-.171.372-.341.572-.17.2-.358.446-.511.6-.171.171-.349.358-.15.701.199.343.884 1.458 1.896 2.361 1.302 1.162 2.4 1.523 2.743 1.694.343.172.544.143.744-.086.2-.229.856-.998 1.085-1.341.228-.344.457-.286.77-.171.314.114 1.996.942 2.339 1.114.342.171.57.257.656.4.085.143.085.83-.198 1.623z"/>
+                </svg>
+                <span>Order on WhatsApp</span>
+              </a>
+
+              <a href="#work" class="btn btn-secondary">
+                <span>Explore Our Work</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Trust Highlights -->
+            <div class="hero-trust-row">
+              <div class="trust-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                <span>100% Fresh Ingredients</span>
+              </div>
+              <div class="trust-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                <span>Delivery & Pickup Only</span>
+              </div>
+              <div class="trust-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                <span>Made to Order</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Media Presentation -->
+          <div class="hero-media-wrap">
+            <div class="hero-main-frame">
+              <img src="assets/images/hero-jollof.jpg" alt="Davfundant Signature Smoky Jollof Rice with Golden Grilled Chicken and Fried Plantains" width="600" height="480">
+            </div>
+
+            <!-- Top Floating Badge -->
+            <div class="floating-badge badge-top-left">
+              <div class="badge-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <div class="badge-text">
+                <span class="badge-title">Strict Kitchen Hygiene</span>
+                <span class="badge-sub">Cleanliness & Standard</span>
+              </div>
+            </div>
+
+            <!-- Bottom Floating Badge -->
+            <div class="floating-badge badge-bottom-right">
+              <div class="badge-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div class="badge-text">
+                <span class="badge-title">Prompt Service</span>
+                <span class="badge-sub">Ready When Promised</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Down Indicator -->
+      <a href="#about" class="hero-scroll-indicator" aria-label="Scroll down to About section">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- =======================================================================
+         3. BRAND INTRO / ABOUT DAVFUNDANT FOODS
+         ======================================================================= -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left: Media Column -->
+          <div class="about-media-col">
+            <div class="about-image-wrapper">
+              <img src="assets/images/ofada-ayamase.jpg" alt="Gourmet Nigerian Ofada Rice with Designer Ayamase Sauce" loading="lazy" width="560" height="520">
+              <div class="about-stamp">
+                <span class="about-stamp-tag">Our Promise</span>
+                <p class="about-stamp-desc">"No time to cook? We make life easier!"</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Narrative Column -->
+          <div class="about-content-col">
+            <span class="section-tag">About Davfundant Foods</span>
+            <h2 class="section-title">More Than Food. It's a Standard.</h2>
+
+            <p class="about-lead">
+              We started Davfundant Foods with a clear conviction: that exceptional Nigerian food should be synonymous with reliability, hygiene, and genuine culinary passion.
+            </p>
+
+            <p class="about-body">
+              Every dish that leaves our kitchen is a reflection of our core values. We don't take shortcuts with seasoning or freshness. Whether preparing individual daily meals, bespoke orders for family dinners, or generous catering trays for corporate and private events, we deliver food that honors tradition while upholding modern standards of quality and service.
+            </p>
+
+            <!-- Value Statistics Cards -->
+            <div class="about-stats-row">
+              <div class="stat-item">
+                <span class="stat-header">Quality</span>
+                <span class="stat-label">Every detail matters.</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-header">Passion</span>
+                <span class="stat-label">Food prepared with purpose.</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-header">Trust</span>
+                <span class="stat-label">Customers at our heart.</span>
+              </div>
+            </div>
+
+            <div>
+              <a href="#contact" class="btn btn-primary">
+                <span>Experience Our Standard</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. OUR WORK / FOOD SHOWCASE (GALLERY)
+         ======================================================================= -->
+    <section class="gallery-section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Work & Menu</span>
+          <h2 class="section-title">A Taste of What We Do</h2>
+          <p class="section-subtitle">
+            Explore our handcrafted dishes and catering specialties. Each order is prepared fresh to deliver rich, authentic flavors right to your doorstep.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="gallery-filters" id="galleryFilters" role="tablist" aria-label="Dish category filters">
+          <!-- Dynamic Filter Buttons injected by gallery.js -->
+        </div>
+
+        <!-- Masonry / Editorial Gallery Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Dynamic Gallery Cards injected by gallery.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. FEATURED WORK (EDITORIAL SPOTLIGHTS)
+         ======================================================================= -->
+    <section class="featured-section" id="featured">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Culinary Spotlight</span>
+          <h2 class="section-title">Signature Davfundant Creations</h2>
+          <p class="section-subtitle">
+            An editorial look into the dishes that define our brand and have earned the trust of food lovers across Lagos.
+          </p>
+        </div>
+
+        <!-- Spotlight 1: Jollof Feast -->
+        <div class="featured-row">
+          <div class="featured-media">
+            <img src="assets/images/hero-jollof.jpg" alt="Signature Party Jollof Feast" loading="lazy">
+            <span class="featured-badge">Signature Special</span>
+          </div>
+          <div class="featured-content">
+            <span class="featured-category">Rice & Entrées</span>
+            <h3 class="featured-title">The Davfundant Signature Jollof Feast</h3>
+            <p class="featured-desc">
+              Smoky, richly seasoned long-grain rice infused with ripe plum tomatoes, sweet tatashe peppers, and authentic Nigerian party herbs. Served with succulent glazed grilled chicken and sweet caramelized dodo plantains.
+            </p>
+            <div class="featured-highlight-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+              <span>Highlight: Authentic Firewood Aroma & Herb-Glazed Golden Protein</span>
+            </div>
+            <div>
+              <a href="https://wa.me/2348095980779?text=Hello%20Davfundant%20Foods%2C%20I%20would%20like%20to%20order%20the%20Signature%20Jollof%20Feast" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <span>Order This Dish</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Spotlight 2: Ofada & Ayamase -->
+        <div class="featured-row reverse">
+          <div class="featured-media">
+            <img src="assets/images/ofada-ayamase.jpg" alt="Gourmet Ofada Rice & Designer Ayamase" loading="lazy">
+            <span class="featured-badge">Heritage Recipe</span>
+          </div>
+          <div class="featured-content">
+            <span class="featured-category">Traditional Delicacy</span>
+            <h3 class="featured-title">Gourmet Ofada Rice & Designer Ayamase</h3>
+            <p class="featured-desc">
+              Fragrant unpolished short-grain Ofada rice accompanied by our legendary dark green bleached palm oil Ayamase sauce. Packed with fermented locust beans (iru), bite-sized assorted beef cuts, and boiled egg halves.
+            </p>
+            <div class="featured-highlight-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+              <span>Highlight: Traditional Bleached Palm Oil, Locust Beans & Slow Stewing</span>
+            </div>
+            <div>
+              <a href="https://wa.me/2348095980779?text=Hello%20Davfundant%20Foods%2C%20I%20would%20like%20to%20order%20the%20Gourmet%20Ofada%20Rice%20and%20Ayamase" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <span>Order This Dish</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Spotlight 3: Fire-Roasted Asun -->
+        <div class="featured-row">
+          <div class="featured-media">
+            <img src="assets/images/asun-peppered.jpg" alt="Spicy Asun Peppered Goat Meat Grills" loading="lazy">
+            <span class="featured-badge">Customer Favorite</span>
+          </div>
+          <div class="featured-content">
+            <span class="featured-category">Grills & Bites</span>
+            <h3 class="featured-title">Fire-Roasted Spicy Asun & Grills</h3>
+            <p class="featured-desc">
+              Tender goat meat slow-roasted over embers to achieve a smoky char, tossed vigorously in crushed scotch bonnet peppers, rings of sweet red onions, and indigenous aromatics. Guaranteed to satisfy lovers of bold spice.
+            </p>
+            <div class="featured-highlight-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+              <span>Highlight: Charcoal Fire Char & Freshly Crushed Habanero Blend</span>
+            </div>
+            <div>
+              <a href="https://wa.me/2348095980779?text=Hello%20Davfundant%20Foods%2C%20I%20would%20like%20to%20order%20the%20Spicy%20Asun%20Grills" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <span>Order This Dish</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. WHY DAVFUNDANT FOODS
+         ======================================================================= -->
+    <section class="why-section" id="why">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">The Davfundant Advantage</span>
+          <h2 class="section-title">Why Choose Davfundant?</h2>
+          <p class="section-subtitle">
+            We hold ourselves to a standard that puts your satisfaction, health, and dining enjoyment first at all times.
+          </p>
+        </div>
+
+        <div class="why-grid" id="whyGrid">
+          <!-- Dynamic cards injected from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. THE FOUNDER / OWNER SECTION
+         ======================================================================= -->
+    <section class="founder-section" id="founder">
+      <div class="container">
+        <div class="founder-grid">
+          <!-- Founder Media Frame -->
+          <div class="founder-media">
+            <div class="founder-card-frame">
+              <div class="founder-portrait-container">
+                <div class="founder-placeholder-icon">
+                  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                  </svg>
+                </div>
+                <span class="founder-badge-holder">Founder & Culinary Director</span>
+                <h3 class="founder-placeholder-name">[OWNER NAME]</h3>
+                <p class="founder-placeholder-note">Davfundant Foods Leadership</p>
+              </div>
+
+              <div class="founder-quote-banner">
+                "Every great brand starts with a passion worth sharing."
+              </div>
+            </div>
+          </div>
+
+          <!-- Founder Bio & Story -->
+          <div class="founder-content">
+            <span class="section-tag">Leadership & Vision</span>
+            <h2 class="section-title">Meet the Person Behind Davfundant Foods</h2>
+            <span class="founder-title">Founder & Culinary Director — [OWNER NAME]</span>
+
+            <p class="founder-bio">
+              [FOUNDER BIO - Davfundant Foods was founded out of a deep dedication to culinary excellence, authentic flavor, and dependable service. Recognizing that many individuals and families struggle to find wholesome, freshly prepared meals amidst busy schedules, our founder set out to create a food brand where every meal is prepared with meticulous care, hygiene, and purpose. From our kitchen to your table, our commitment is simple: your complete satisfaction, every single time.]
+            </p>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="#contact" class="btn btn-primary">
+                <span>Connect With Us</span>
+              </a>
+              <a href="https://wa.me/2348095980779" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <span>Chat Directly on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         8. BRAND STORY / JOURNEY TIMELINE
+         ======================================================================= -->
+    <section class="journey-section" id="journey">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Growth</span>
+          <h2 class="section-title">The Davfundant Journey</h2>
+          <p class="section-subtitle">
+            From humble beginnings fueled by culinary passion to an emerging food brand trusted by families and event hosts.
+          </p>
+        </div>
+
+        <div class="timeline-container" id="timelineContainer">
+          <!-- Dynamic timeline steps injected from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         9. TESTIMONIALS SECTION
+         ======================================================================= -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Customer Experiences</span>
+          <h2 class="section-title">What Our Customers Say</h2>
+          <p class="section-subtitle">
+            Genuine satisfaction is our highest reward. Here is what customers love about ordering from Davfundant Foods.
+          </p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonialsGrid">
+          <!-- Dynamic testimonial cards injected from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         10. SOCIAL MEDIA SECTION
+         ======================================================================= -->
+    <section class="social-section" id="social">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Stay Connected</span>
+          <h2 class="section-title">Follow Davfundant Foods</h2>
+          <p class="section-subtitle">
+            Join our online community for kitchen updates, behind-the-scenes preparation, and daily specials.
+          </p>
+        </div>
+
+        <!-- Curated Visual Feed Grid -->
+        <div class="social-feed-grid">
+          <div class="social-tile">
+            <img src="assets/images/hero-jollof.jpg" alt="Davfundant Party Jollof" loading="lazy">
+            <div class="social-tile-overlay">
+              <span>#DavfundantJollof</span>
+            </div>
+          </div>
+          <div class="social-tile">
+            <img src="assets/images/ofada-ayamase.jpg" alt="Ayamase Designer Rice" loading="lazy">
+            <div class="social-tile-overlay">
+              <span>#OfadaSpecial</span>
+            </div>
+          </div>
+          <div class="social-tile">
+            <img src="assets/images/small-chops.jpg" alt="Party Small Chops Platter" loading="lazy">
+            <div class="social-tile-overlay">
+              <span>#LagosSmallChops</span>
+            </div>
+          </div>
+          <div class="social-tile">
+            <img src="assets/images/asun-peppered.jpg" alt="Spicy Asun Grills" loading="lazy">
+            <div class="social-tile-overlay">
+              <span>#AsunLovers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Platform Connect Links -->
+        <div class="social-buttons-row">
+          <a href="[INSTAGRAM_URL]" class="social-pill" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span>Instagram: [INSTAGRAM_URL]</span>
+          </a>
+
+          <a href="https://wa.me/2348095980779" class="social-pill" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.878.479 1.848.732 2.849.733h.001c3.18 0 5.767-2.586 5.768-5.766 0-1.54-.599-2.989-1.688-4.078-1.09-1.09-2.538-1.69-4.08-1.697zm6.758 10.457c-.282.793-1.396 1.455-2.28 1.646-.607.13-1.4.233-4.07-1.116-3.414-1.722-5.61-5.187-5.782-5.414-.167-.228-1.385-1.844-1.385-3.518 0-1.674.877-2.497 1.189-2.84.312-.344.68-.43.907-.43.227 0 .454.002.653.012.211.01.493-.08.771.587.283.687.964 2.355 1.05 2.527.085.172.142.373.028.6-.114.228-.171.372-.341.572-.17.2-.358.446-.511.6-.171.171-.349.358-.15.701.199.343.884 1.458 1.896 2.361 1.302 1.162 2.4 1.523 2.743 1.694.343.172.544.143.744-.086.2-.229.856-.998 1.085-1.341.228-.344.457-.286.77-.171.314.114 1.996.942 2.339 1.114.342.171.57.257.656.4.085.143.085.83-.198 1.623z"/>
+            </svg>
+            <span>WhatsApp Community</span>
+          </a>
+
+          <a href="[FACEBOOK_URL]" class="social-pill" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            <span>Facebook: [FACEBOOK_URL]</span>
+          </a>
+
+          <a href="[TIKTOK_URL]" class="social-pill" target="_blank" rel="noopener noreferrer" aria-label="Follow us on TikTok">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.49 6.32 6.32 0 0 0 1.86-4.48V8.71a8.28 8.28 0 0 0 3.91 1.48V6.69z"/>
+            </svg>
+            <span>TikTok: [TIKTOK_URL]</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         11. CONTACT / ORDER SECTION
+         ======================================================================= -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Direct Ordering</span>
+          <h2 class="section-title">Ready to Place an Order?</h2>
+          <p class="section-subtitle">Let's make something delicious for you. Follow our seamless ordering steps or build your custom order message below.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Official 7-Step Order Process Guide -->
+          <div class="guide-card">
+            <h3 class="guide-title">How To Place Your Order</h3>
+            <p class="guide-subtitle">Simple, transparent, and direct to our kitchen:</p>
+
+            <div class="order-steps-grid" id="orderStepsGrid">
+              <!-- Injected from config.js -->
+            </div>
+
+            <!-- Direct Contact Box -->
+            <div class="quick-info-grid">
+              <div class="quick-info-box">
+                <span class="quick-info-label">WhatsApp Lines</span>
+                <span class="quick-info-val brand-phone">0809-598-0779, 0903-327-5701</span>
+              </div>
+              <div class="quick-info-box">
+                <span class="quick-info-label">Email Enquiries</span>
+                <a href="mailto:Davfundantglobal@gmail.com" class="quick-info-val brand-email">Davfundantglobal@gmail.com</a>
+              </div>
+              <div class="quick-info-box">
+                <span class="quick-info-label">Service Model</span>
+                <span class="quick-info-val brand-service-model">Delivery & Pickup only</span>
+              </div>
+              <div class="quick-info-box">
+                <span class="quick-info-label">Location Coverage</span>
+                <span class="quick-info-val">Lagos, Nigeria</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive WhatsApp Order Builder -->
+          <div class="order-builder-card">
+            <div class="builder-header">
+              <h3 class="builder-title">Order Builder</h3>
+              <p class="builder-desc">Select your desired meal and portion to generate your WhatsApp order message instantly.</p>
+            </div>
+
+            <form class="builder-form" id="orderBuilderForm" onsubmit="return false;">
+              <div class="form-group">
+                <label for="orderDishSelect" class="form-label">1. Select Food / Offering</label>
+                <select id="orderDishSelect" class="form-select">
+                  <!-- Populated dynamically from gallery items -->
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="orderPortionSelect" class="form-label">2. Portion / Serving Size</label>
+                <select id="orderPortionSelect" class="form-select" disabled>
+                  <option value="">-- Select dish first --</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="orderDeliveryType" class="form-label">3. Fulfillment Method</label>
+                <select id="orderDeliveryType" class="form-select">
+                  <option value="Delivery to Doorstep">Delivery to Doorstep (Lagos)</option>
+                  <option value="Direct Kitchen Pickup">Direct Kitchen Pickup</option>
+                  <option value="Event Catering Enquiry">Event Catering Enquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="orderNotes" class="form-label">4. Special Instructions / Notes (Optional)</label>
+                <textarea id="orderNotes" class="form-textarea" placeholder="e.g. Extra spicy, no onions, delivery address or event date..."></textarea>
+              </div>
+
+              <button type="button" class="builder-submit-btn" id="submitWhatsAppOrder">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.878.479 1.848.732 2.849.733h.001c3.18 0 5.767-2.586 5.768-5.766 0-1.54-.599-2.989-1.688-4.078-1.09-1.09-2.538-1.69-4.08-1.697zm6.758 10.457c-.282.793-1.396 1.455-2.28 1.646-.607.13-1.4.233-4.07-1.116-3.414-1.722-5.61-5.187-5.782-5.414-.167-.228-1.385-1.844-1.385-3.518 0-1.674.877-2.497 1.189-2.84.312-.344.68-.43.907-.43.227 0 .454.002.653.012.211.01.493-.08.771.587.283.687.964 2.355 1.05 2.527.085.172.142.373.028.6-.114.228-.171.372-.341.572-.17.2-.358.446-.511.6-.171.171-.349.358-.15.701.199.343.884 1.458 1.896 2.361 1.302 1.162 2.4 1.523 2.743 1.694.343.172.544.143.744-.086.2-.229.856-.998 1.085-1.341.228-.344.457-.286.77-.171.314.114 1.996.942 2.339 1.114.342.171.57.257.656.4.085.143.085.83-.198 1.623z"/>
+                </svg>
+                <span>Send Order via WhatsApp</span>
+              </button>
+
+              <p class="builder-privacy-note">
+                Clicking opens WhatsApp directly with your pre-formatted order details for instant response.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       12. POLISHED FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Brand Summary -->
+        <div class="footer-col-brand">
+          <img src="assets/images/logo-web.png" alt="Davfundant Foods" class="footer-brand-logo">
+          <p class="footer-about">
+            Quality food, thoughtfully prepared and proudly served by Davfundant Foods. Dedicated to freshness, rich authentic flavors, and dependable customer service.
+          </p>
+          <a href="https://wa.me/2348095980779" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="footerWhatsappBtn" style="padding: 0.65rem 1.25rem; font-size: 0.85rem;">
+            <span>Order on WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="footer-col-links">
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About Brand</a></li>
+            <li><a href="#work" class="footer-link">Our Work / Menu</a></li>
+            <li><a href="#featured" class="footer-link">Featured Dishes</a></li>
+            <li><a href="#why" class="footer-link">Why Davfundant</a></li>
+            <li><a href="#founder" class="footer-link">The Founder</a></li>
+            <li><a href="#contact" class="footer-link">Contact & Ordering</a></li>
+          </ul>
+        </div>
+
+        <!-- Operations & Hours -->
+        <div class="footer-col-hours">
+          <h4 class="footer-col-title">Service & Hours</h4>
+          <ul class="footer-hours-list">
+            <li><strong>Model:</strong> Delivery and Pickup only</li>
+            <li><strong>Location:</strong> Lagos, Nigeria</li>
+            <li><strong>Hours:</strong> Mon – Sat: 8:00 AM – 7:00 PM</li>
+            <li><strong>Phone:</strong> <span class="brand-phone">0809-598-0779</span></li>
+            <li><strong>Email:</strong> <span class="brand-email">Davfundantglobal@gmail.com</span></li>
+          </ul>
+        </div>
+
+        <!-- Social Media Presence -->
+        <div class="footer-col-social">
+          <h4 class="footer-col-title">Connect</h4>
+          <p style="font-size: 0.9rem; color: var(--text-inverse-muted); margin-bottom: 1rem;">
+            Follow our culinary journey and catch fresh updates on our social channels.
+          </p>
+          <ul class="footer-links-list">
+            <li><a href="[INSTAGRAM_URL]" class="footer-link">Instagram: [INSTAGRAM_URL]</a></li>
+            <li><a href="https://wa.me/2348095980779" class="footer-link">WhatsApp: +234 809 598 0779</a></li>
+            <li><a href="[FACEBOOK_URL]" class="footer-link">Facebook: [FACEBOOK_URL]</a></li>
+            <li><a href="[TIKTOK_URL]" class="footer-link">TikTok: [TIKTOK_URL]</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 Davfundant Foods. All rights reserved.</p>
+        <p class="footer-motto">Designed with purpose. Built for growth.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       13. FLOATING WHATSAPP BUTTON (DESKTOP & MOBILE)
+       ========================================================================= -->
+  <a href="https://wa.me/2348095980779" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" id="floatingWhatsapp" aria-label="Order on WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.878.479 1.848.732 2.849.733h.001c3.18 0 5.767-2.586 5.768-5.766 0-1.54-.599-2.989-1.688-4.078-1.09-1.09-2.538-1.69-4.08-1.697zm6.758 10.457c-.282.793-1.396 1.455-2.28 1.646-.607.13-1.4.233-4.07-1.116-3.414-1.722-5.61-5.187-5.782-5.414-.167-.228-1.385-1.844-1.385-3.518 0-1.674.877-2.497 1.189-2.84.312-.344.68-.43.907-.43.227 0 .454.002.653.012.211.01.493-.08.771.587.283.687.964 2.355 1.05 2.527.085.172.142.373.028.6-.114.228-.171.372-.341.572-.17.2-.358.446-.511.6-.171.171-.349.358-.15.701.199.343.884 1.458 1.896 2.361 1.302 1.162 2.4 1.523 2.743 1.694.343.172.544.143.744-.086.2-.229.856-.998 1.085-1.341.228-.344.457-.286.77-.171.314.114 1.996.942 2.339 1.114.342.171.57.257.656.4.085.143.085.83-.198 1.623z"/>
+    </svg>
+  </a>
+
+  <!-- =========================================================================
+       14. DISH DETAIL LIGHTBOX MODAL
+       ========================================================================= -->
+  <div class="modal" id="dishModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close-btn" id="modalClose" aria-label="Close dish details">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-grid">
+        <div class="modal-image-col">
+          <img src="assets/images/hero-jollof.jpg" alt="Dish preview" id="modalImage">
+        </div>
+
+        <div class="modal-details-col">
+          <div class="modal-badge-row">
+            <span class="modal-badge" id="modalCategory">Signature Dish</span>
+            <span class="modal-badge" id="modalTag" style="background-color: var(--color-amber-subtle); color: var(--color-amber-hover);">Customer Favorite</span>
+          </div>
+
+          <h3 class="modal-title" id="modalTitle">Dish Title</h3>
+          <p class="modal-desc" id="modalDesc">Detailed dish description...</p>
+
+          <div>
+            <h4 class="modal-options-title">Available Portions / Servings</h4>
+            <div class="modal-options-list" id="modalOptions">
+              <!-- Portions pills injected by gallery.js -->
+            </div>
+          </div>
+
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="modalWhatsappBtn" style="width: 100%;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.878.479 1.848.732 2.849.733h.001c3.18 0 5.767-2.586 5.768-5.766 0-1.54-.599-2.989-1.688-4.078-1.09-1.09-2.538-1.69-4.08-1.697zm6.758 10.457c-.282.793-1.396 1.455-2.28 1.646-.607.13-1.4.233-4.07-1.116-3.414-1.722-5.61-5.187-5.782-5.414-.167-.228-1.385-1.844-1.385-3.518 0-1.674.877-2.497 1.189-2.84.312-.344.68-.43.907-.43.227 0 .454.002.653.012.211.01.493-.08.771.587.283.687.964 2.355 1.05 2.527.085.172.142.373.028.6-.114.228-.171.372-.341.572-.17.2-.358.446-.511.6-.171.171-.349.358-.15.701.199.343.884 1.458 1.896 2.361 1.302 1.162 2.4 1.523 2.743 1.694.343.172.544.143.744-.086.2-.229.856-.998 1.085-1.341.228-.344.457-.286.77-.171.314.114 1.996.942 2.339 1.114.342.171.57.257.656.4.085.143.085.83-.198 1.623z"/>
+            </svg>
+            <span>Order This Dish on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
